@@ -16,7 +16,7 @@ Separate product from Learn Echo (Learnecho/SPI-Practice); its engine was copied
 - Disciplines: Pathology, Physiology, Pharmacology, Microbiology, Immunology, Biochemistry, Genetics, Anatomy, Embryology, Behavioral science, Histology & cell biology, Nutrition.
 - Original questions only. Never copy from UWorld, Amboss, NBME, First Aid or any other paid source.
 - Stems must be exam-style clinical vignettes (about 90 to 150 words): age and sex, presenting problem, history, medications, social and family history, vital signs, exam, labs (one per line), with some irrelevant details. Do not name the diagnosis; make the student work it out, then answer a second-step question (mechanism, next step, drug, complication). End with "Which of the following...?".
-- Batches done: s1_batch1 (100, all systems; vignette stems in tools/qsrc/s1_batch1_long.py); s1_batch2 (100, all systems, written in parts tools/qsrc/s1_batch2_a..e.py, combined in s1_batch2.py).
+- Batches done: s1_batch1 (100, all systems; vignette stems in tools/qsrc/s1_batch1_long.py); s1_batch2 (100, all systems, written in parts tools/qsrc/s1_batch2_a..e.py, combined in s1_batch2.py); s1_batch3 (100, filled system gaps toward the weights, parts tools/qsrc/s1_batch3_a..e.py, combined in s1_batch3.py).
 
 ## Features
 - Today's goal from the study plan (exam date + hours/day), mixing due reviews (~60%) with new questions.
